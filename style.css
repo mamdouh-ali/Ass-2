@@ -18,7 +18,7 @@ img {
 }
 
 .hero-content {
-    width: 45%;
+    width: 50%;
     float: left;
 }
 
@@ -35,7 +35,7 @@ img {
 
 .hero-content-right {
 
-    padding: 15px;
+    margin: 0 auto;
 }
 
 .hero-content-right img {
@@ -43,7 +43,7 @@ img {
 }
 
 .hero-content-left {
-    padding: 15px;
+    margin: 0 auto;
     font-size: 20px;
 }
 
@@ -74,12 +74,12 @@ img {
     padding: 20px;
 
 }
-
+/* 
 .feature {
     width: 30%;
     float: left;
     padding: 10px;
-}
+} */
 
 .section-description {
     font-size: 20px;
@@ -87,25 +87,25 @@ img {
 }
 
 .card1 {
-    width: 30%;
+    width: 30.3333%;
     float: left;
     background-color: cadetblue;
-    margin: 10px;
+    margin: auto
 }
 
 .card2 {
-    width: 30%;
+    width: 30.3333%;
     float: left;
     background-color: lightgreen;
-    margin: 10px;
+    margin: 0px auto;
 
 }
 
 .card3 {
-    width: 30%;
+    width: 30.3333%;
     float: left;
     background-color: mediumpurple;
-    margin: 10px;
+    margin: 0px auto;
 
 }
 
